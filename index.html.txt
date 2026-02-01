@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Diexco Aquitaine | Diagnostics Immobiliers</title>
+    <style>
+        :root {
+            --primary: #1a4a7a;
+            --secondary: #f4f7f6;
+            --accent: #e67e22;
+            --text: #333;
+        }
+        body { font-family: 'Segoe UI', sans-serif; margin: 0; color: var(--text); background-color: var(--secondary); }
+        header { background: white; padding: 1rem 5%; display: flex; justify-content: space-between; align-items: center; box-shadow: 0 2px 5px rgba(0,0,0,0.1); }
+        .logo { font-size: 1.5rem; font-weight: bold; color: var(--primary); }
+        nav a { margin-left: 20px; text-decoration: none; color: var(--text); font-weight: 500; }
+        .hero { background: linear-gradient(rgba(26, 74, 122, 0.8), rgba(26, 74, 122, 0.8)), url('https://images.unsplash.com/photo-1560518883-ce09059eeffa?auto=format&fit=crop&w=1200&q=80'); 
+                height: 400px; background-size: cover; color: white; display: flex; flex-direction: column; justify-content: center; align-items: center; text-align: center; padding: 0 20px; }
+        .hero h1 { font-size: 2.5rem; margin-bottom: 10px; }
+        .btn { background: var(--accent); color: white; padding: 12px 25px; border: none; border-radius: 5px; cursor: pointer; text-decoration: none; font-weight: bold; margin-top: 20px; }
+        .services { display: grid; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); gap: 20px; padding: 50px 5%; }
+        .card { background: white; padding: 20px; border-radius: 8px; box-shadow: 0 4px 6px rgba(0,0,0,0.05); text-align: center; }
+        .card h3 { color: var(--primary); }
+    </style>
+</head>
+<body>
+
+<header>
+    <div class="logo">Diexco Aquitaine</div>
+    <nav>
+        <a href="#services">Diagnostics</a>
+        <a href="#contact">Contact</a>
+    </nav>
+</header>
+
+<section class="hero">
+    <h1>Expertise & Diagnostics Immobiliers en Aquitaine</h1>
+    <p>Vente ou Location : sécurisez vos transactions avec un partenaire certifié.</p>
+    <a href="#contact" class="btn">Obtenir un devis gratuit</a>
+</section>
+
+<section class="services" id="services">
+    <div class="card">
+        <h3>DPE</h3>
+        <p>Évaluation de la performance énergétique de votre logement.</p>
+    </div>
+    <div class="card">
+        <h3>Amiante / Plomb</h3>
+        <p>Détection des matériaux dangereux pour la santé.</p>
+    </div>
+    <div class="card">
+        <h3>Gaz / Électricité</h3>
+        <p>Contrôle de la sécurité de vos installations intérieures.</p>
+    </div>
+</section>
+
+</body>
+</html>
